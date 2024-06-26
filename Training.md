@@ -1,5 +1,5 @@
-## 2. Training
-### 2.1. Basic command
+# 2. Training
+## 2.1. Basic command
 ```bash
 python main.py fit \
     --data.path DATASET_PATH \
@@ -12,7 +12,7 @@ It can detect some dataset type automatically. You can also specify type with op
     * `python utils/ckpt2ply.py outputs/lego`
     * `python utils/ckpt2ply.py outputs/lego/checkpoints/epoch=300-step=30000.ckpt`
   * [Option 2]: Start training with option: `--model.save_ply true`
-### 2.2. Some useful options
+## 2.2. Some useful options
 * Run training with web viewer
 ```bash
 python main.py fit \
